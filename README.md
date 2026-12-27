@@ -26,6 +26,7 @@ what you're learning, and the kind of role you're looking for. -->
 | Project | Description | Tech | Status |
 | ------- | ----------- | ---- | ------ |
 | [AI Engineer Journey](projects/ai-engineer-journey) | My 9-month, from-scratch path to AI engineer: curriculum, quizzes, tested exercises and a progress tracker | Python | 🚧 In progress |
+| [Gym and Calories](projects/gym-and-calories) | Android and Wear OS app that keeps track of food, calories burned and gym visits mostly by itself, without any internet access. Pictures and design; the source is private | Kotlin | 🚧 In progress |
 <!-- projects:end -->
 
 <sub>Status: ✅ Complete · 🚧 In progress · 🧪 Experimental</sub>
@@ -76,4 +77,5 @@ day to day are in the [git cheat sheet](docs/git-cheatsheet.md).
 
 ## License
 
-[MIT](LICENSE). Feel free to learn from or reuse anything here.
+[MIT](LICENSE). Feel free to learn from or reuse anything here, except the text and pictures of
+[Gym and Calories](projects/gym-and-calories#credits-and-rights).
